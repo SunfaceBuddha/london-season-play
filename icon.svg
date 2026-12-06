@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#7b2d3b"/>
+  <rect x="36" y="36" width="440" height="440" rx="28" fill="none" stroke="#d9b86a" stroke-width="6"/>
+  <text x="256" y="300" text-anchor="middle" font-family="Georgia, 'Liberation Serif', 'DejaVu Serif', serif" font-size="210" fill="#f4ecdc">ЛС</text>
+  <text x="256" y="390" text-anchor="middle" font-family="Georgia, 'Liberation Serif', 'DejaVu Serif', serif" font-size="56" letter-spacing="8" fill="#d9b86a">1816</text>
+</svg>
