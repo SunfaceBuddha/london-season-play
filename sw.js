@@ -15,8 +15,8 @@
 //   from the device, else from the network. Nothing is cached at run time: the
 //   device holds exactly one whole build, the one this worker installed.
 
-const VERSION = "f2f4ef147b64";
-const FILES = ["apple-touch-icon.png","assets/index-CLGw3Efy.js","assets/index-GcQyBclb.css","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"];
+const VERSION = "14739e6223ee";
+const FILES = ["apple-touch-icon.png","assets/index-D1PcxyEh.js","assets/index-GcQyBclb.css","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"];
 const PREFIX = 'london-season:';
 const CACHE = `${PREFIX}${VERSION}`;
 /** How long opening the game waits for the network (Claude's choice, 06.12.2026). */
