@@ -90,7 +90,7 @@
         <button data-act="new">${G.newGame}</button>
         <button data-act="close-menu">${G.close}</button>
       </div>
-      <p class="muted build">${G.build} ${J(`406b2e1-202612071110`)}</p>
+      <p class="muted build">${G.build} ${J(`7fe2f12-202612071143`)}</p>
     </div>`}function Kn(e){let t=e.ev,n=d(e.day),r=`${n.date} ${G.months[n.month]}`;return t.type===`resolved`?`<p><b>${r}, ${J(_.actions[t.action])}.</b> ${J(t.text)}</p>`:t.type===`notice`?`<p class="muted"><b>${r}.</b> ${J(xn(t.key,t.params??{},Y,e=>S(e)))}</p>`:``}function qn(e){let t=e.log.slice().reverse().map(Kn).filter(Boolean);return`<div class="scrim" data-act="close-journal"></div>
     <div class="sheet tall">
       <h3>${G.journal}</h3>
