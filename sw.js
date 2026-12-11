@@ -15,8 +15,8 @@
 //   from the device, else from the network. Nothing is cached at run time: the
 //   device holds exactly one whole build, the one this worker installed.
 
-const VERSION = "b59344b0d474";
-const FILES = ["apple-touch-icon.png","assets/index-B6CTl_Xe.js","assets/index-GcQyBclb.css","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"];
+const VERSION = "0e7b27652570";
+const FILES = ["apple-touch-icon.png","assets/main-Cg7L_Xxk.js","assets/main-GcQyBclb.css","assets/p2-CRo9eZrm.js","assets/p2-H00_Zc2P.css","assets/rng-D07phy_z.js","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest","p2/index.html","p2/manifest.webmanifest"];
 const PREFIX = 'london-season:';
 const CACHE = `${PREFIX}${VERSION}`;
 /** How long opening the game waits for the network (Claude's choice, 06.12.2026). */
@@ -60,7 +60,14 @@ async function openGame(req) {
   } catch {
     // no network: open the build on the device
   }
-  const saved = await caches.match(SHELL, { cacheName: CACHE, ignoreVary: true });
+  // The page asked for (P2 lives at p2/, 111226-10), else the first page.
+  const page = new URL(req.url);
+  page.search = '';
+  page.hash = '';
+  if (page.pathname.endsWith('/')) page.pathname += 'index.html';
+  const saved =
+    (await caches.match(page.href, { cacheName: CACHE, ignoreVary: true })) ??
+    (await caches.match(SHELL, { cacheName: CACHE, ignoreVary: true }));
   return saved ?? network; // nothing on the device yet: wait for the network
 }
 
