@@ -90,7 +90,7 @@ import{i as e,n as t,r as n,t as r}from"./rng-D07phy_z.js";var i={poundsPerCard:
         <button data-act="new">${G.newGame}</button>
         <button data-act="close-menu">${G.close}</button>
       </div>
-      <p class="muted build">${G.build} ${J(`f43230f-202612111617`)}</p>
+      <p class="muted build">${G.build} ${J(`0aca163-202612120645`)}</p>
     </div>`}function cr(e){let t=e.ev,n=h(e.day),r=`${n.date} ${G.months[n.month]}`;return t.type===`resolved`?`<p><b>${r}, ${J(y.actions[t.action])}.</b> ${J(t.text)}</p>`:t.type===`notice`?`<p class="muted"><b>${r}.</b> ${J(Fn(t.key,t.params??{},Y,e=>de(e)))}</p>`:``}function lr(e){let t=e.log.slice().reverse().map(cr).filter(Boolean);return`<div class="scrim" data-act="close-journal"></div>
     <div class="sheet tall">
       <h3>${G.journal}</h3>
